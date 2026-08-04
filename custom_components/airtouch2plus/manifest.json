@@ -10,6 +10,6 @@
   "issue_tracker": "https://github.com/honeybadger44/homeassistant-airtouch2plus/issues",
   "requirements": ["airtouch2==0.8.7"],
   "ssdp": [],
-  "version": "0.2.12",
+  "version": "0.3.0",
   "zeroconf": []
 }

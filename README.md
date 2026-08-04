@@ -26,6 +26,19 @@ for its normal compressor, mode, fan, setpoint, and safety behaviour.
 |---|---|
 | `climate` | AC temperature, mode, setpoint, and fan-speed control |
 | `fan` | Zone power and damper-percentage control |
+| `number` | One-shot native Touchpad 1 temperature reporting |
+
+### Reporting a Home Assistant temperature to AirTouch
+
+The **AirTouch 2+ Touchpad 1 Reported temperature** number entity sends one
+native Touchpad 1 temperature report whenever its value is set. It accepts
+0.0-40.0 degrees Celsius in 0.1-degree steps.
+
+The integration does not repeat or restore this value. Use a Home Assistant
+automation to set it periodically while an override is wanted. If those updates
+stop, the physical touchpad naturally resumes reporting its own temperature.
+Any temperature calibration configured on the physical panel is still applied
+by AirTouch.
 
 ## Installation
 

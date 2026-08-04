@@ -14,8 +14,14 @@ Notable changes to this fork will be recorded here.
 - Report unavailable current and target temperatures as unavailable instead of
   incorrectly displaying 0 degrees.
 
+### Added
+
+- Added a separate Touchpad 1 reported-temperature number entity. Setting it
+  sends one native temperature report from 0.0 to 40.0 degrees Celsius; Home
+  Assistant automations control any repetition.
+- Prepared the integration version 0.3.0 for this new capability.
+
 ### Planned
 
 - Improve reconnect behaviour.
 - Add read-only touchpad-temperature reporting.
-- Add optional native Touchpad 1 temperature override with automatic failback.

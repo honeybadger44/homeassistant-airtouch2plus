@@ -13,7 +13,7 @@ from homeassistant.helpers.event import async_track_time_interval
 
 from .const import DOMAIN, STATUS_REFRESH_INTERVAL
 
-PLATFORMS: list[Platform] = [Platform.CLIMATE, Platform.FAN]
+PLATFORMS: list[Platform] = [Platform.CLIMATE, Platform.FAN, Platform.NUMBER]
 
 
 async def _async_request_status(client: At2PlusClient) -> None:
