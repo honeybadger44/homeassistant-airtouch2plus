@@ -17,7 +17,6 @@ from homeassistant.components.climate import (
     HVACMode,
     UnitOfTemperature,
     ATTR_TEMPERATURE,
-    PRECISION_WHOLE
 )
 from homeassistant.helpers.entity import DeviceInfo
 
@@ -36,7 +35,6 @@ class Airtouch2PlusClimateEntity(ClimateEntity):
     #
     _attr_max_temp: float = 35.0
     _attr_min_temp: float = 10.0
-    _attr_precision: float = PRECISION_WHOLE
     _attr_target_temperature_step: float = 1.0
     _attr_temperature_unit: str = UnitOfTemperature.CELSIUS
 

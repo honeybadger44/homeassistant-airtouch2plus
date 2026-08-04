@@ -13,6 +13,8 @@ Notable changes to this fork will be recorded here.
 - Changed zone airflow controls from 1% to 5% steps.
 - Report unavailable current and target temperatures as unavailable instead of
   incorrectly displaying 0 degrees.
+- Display climate temperatures to one decimal place instead of forcing them to
+  whole degrees.
 
 ### Added
 
