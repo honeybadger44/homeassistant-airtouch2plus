@@ -13,6 +13,7 @@ work by [@nathanvdh](https://github.com/nathanvdh). It uses
 |---|---|
 | `climate` | AC temperature, mode, setpoint, and fan-speed control |
 | `fan` | Zone power and damper-percentage control |
+| `number` | One-shot native Touchpad 1 temperature reporting |
 
 ## Installation
 
